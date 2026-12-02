@@ -5,8 +5,11 @@ public class ArrayDefinition {
         short[] ages = new short[10];
         String[] surnames = new String[100500];
         float[] prices = new float[40];
-        System.out.print(ages);
-        System.out.print(surnames);
-        System.out.print(prices);
+        ages[0] = 123;
+        surnames[0] = "Chigarov";
+        prices[0] = 1.23f;
+        System.out.println(ages[0]);
+        System.out.println(surnames[0]);
+        System.out.println(prices[0]);
     }
 }
