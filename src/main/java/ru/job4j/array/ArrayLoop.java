@@ -6,7 +6,7 @@ public class ArrayLoop {
         for (int index = 0; index < numbers.length; index++) {
             numbers[index] = index * 2 + 3;
         }
-        for (int number : numbers) {
+        for (int number : numbers) { // 6.0.5. Массивы и цикл for-each [#333581 #402245]
             System.out.println(number);
         }
     }
