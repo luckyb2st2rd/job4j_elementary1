@@ -13,8 +13,8 @@ public class ArrayDefinition {
         name[1] = "nurlan";
         name[2] = "ura";
         name[3] = "vlad";
-        for (int i = 0; i < name.length; i++) {
-            System.out.println(name[i]);
+        for (String s : name) {
+            System.out.println(s);
         }
     }
 }
