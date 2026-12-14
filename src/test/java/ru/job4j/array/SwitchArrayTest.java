@@ -46,5 +46,13 @@ class SwitchArrayTest {
         assertThat(result).containsExactly(expected);
     }
 
-    
+    @Test
+    void whenSwap3to5() {
+        int[] input = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+        int source = 3;
+        int destination = 5;
+        int[] result = SwitchArray.swap(input, source, destination);
+        int[] expected = {1, 2, 3, 6, 5, 4, 7, 8, 9, 10};
+        assertThat(result).containsExactly(expected);
+    }
 }
