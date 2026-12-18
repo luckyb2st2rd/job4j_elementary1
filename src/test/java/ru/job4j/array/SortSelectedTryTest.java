@@ -1,9 +1,10 @@
 package ru.job4j.array;
 
 import org.junit.jupiter.api.Test;
+
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class SortSelectedSecondTryTest {
+class SortSelectedTryTest {
     @Test
     public void whenSortFiveNumbers() {
         int[] data = new int[] {3, 4, 1, 2, 5};
